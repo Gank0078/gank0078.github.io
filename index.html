@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Kai Gan (甘凯) | Academic Homepage</title>
+    <meta name="author" content="Kai Gan">
+    <meta name="description" content="Kai Gan, a PhD student at Southeast University whose research includes weakly supervised learning, reward learning, and credit assignment for large language models and AI agents.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Kai Gan">
+    <meta property="og:description" content="Kai Gan, a PhD student at Southeast University whose research includes weakly supervised learning, reward learning, and credit assignment for large language models and AI agents.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <!-- Base template: jonbarron/jonbarron.github.io at f3bcbc2f2397cfa1980a91e841379209ebc94cc8 -->
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <main id="main" class="page">
+      <header class="bio" id="about">
+        <div class="bio-text">
+          <h1 class="name">Kai Gan <span lang="zh-CN">甘凯</span></h1>
+          <p>I’m a PhD student in the <a href="https://cse.seu.edu.cn/">School of Computer Science and Engineering</a> at <a href="https://www.seu.edu.cn/">Southeast University</a>. I’m fortunate to be advised by <a href="https://palm.seu.edu.cn/weit/">Prof. Tong Wei</a> in the <a href="https://palm.seu.edu.cn/">PALM Group</a>.</p>
+          <p>I study how to turn model predictions and feedback into reliable training signals when human labels are scarce.</p>
+          <p class="bio-links">
+            <a href="mailto:gank@seu.edu.cn">Email</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com.hk/citations?user=pmwEQIUAAAAJ&amp;hl=zh-CN&amp;oi=ao">Google Scholar</a> &nbsp;/&nbsp;
+            <a href="https://github.com/Gank0078">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="images/kai-gan.jpg"><img src="images/kai-gan.jpg" alt="Portrait of Kai Gan" width="456" height="532" fetchpriority="high"></a>
+        </div>
+      </header>
+
+      <section class="section-header" id="publications">
+        <h2 id="publications-title">Research</h2>
+        <p>I currently study reward learning and credit assignment to help large language models and AI agents learn more effectively from feedback. My earlier work spans semi-supervised learning, long-tailed recognition, and vision–language adaptation.</p>
+      </section>
+
+      <section class="papers" aria-labelledby="publications-title">
+        <article class="paper">
+          <div class="paper-media">
+            <div class="one one-short">
+              <a class="paper-figure-link" href="images/rsp-method.webp" title="Enlarge Figure 1(b) from the RSP paper">
+                <img src="images/rsp-method-thumb.webp" alt="RSP Figure 1(b), showing how the reasoning state is updated from one step to the next." width="320" height="226">
+              </a>
+            </div>
+          </div>
+          <div class="paper-info">
+            <h3 class="paper-heading"><a class="papertitle" href="https://arxiv.org/abs/2609.39220">Learning Process Rewards via Reasoning State Propagation</a></h3>
+            <div class="paper-authors"><strong>Kai Gan</strong>, Zi-Hao Zhou, Bo Ye, Jian Zhao, Min-Ling Zhang, Tong Wei</div>
+            <div class="paper-venue"><em>ICLR</em>, <time datetime="2027">2027</time> (<span class="ccf-rank" title="CCF Recommended List, 2026 edition">CCF-A</span>)</div>
+            <div class="paper-links"><a href="https://arxiv.org/pdf/2609.39220" aria-label="PDF for Reasoning State Propagation">PDF</a></div>
+            <p class="paper-desc">Trains process reward models to score intermediate reasoning steps using both step-level and outcome labels.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media">
+            <div class="one one-short">
+              <a class="paper-figure-link" href="images/decon-fig-s5.webp" title="Enlarge Figure S5 from the DeCon paper">
+                <img src="images/decon-fig-s5-thumb.webp" alt="DeCon Figure S5, showing the standard and balanced branches and their cross-branch interactions." width="320" height="174" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="paper-info">
+            <h3 class="paper-heading"><a class="papertitle" href="https://doi.org/10.1109/TPAMI.2026.3694051">Decouple Then Converge: Handling Unknown Unlabeled Distributions in Long-Tailed Semi-Supervised Learning</a></h3>
+            <div class="paper-authors"><strong>Kai Gan</strong>, Tong Wei, Min-Ling Zhang</div>
+            <div class="paper-venue">
+              <em>IEEE TPAMI</em>, <time datetime="2026">2026</time>
+              (<span class="ccf-rank" title="CCF Recommended List, 2026 edition">CCF-A</span>,
+              <span title="2025 Journal Citation Reports (Clarivate)">JCR Q1, IF 20.4</span>)
+            </div>
+            <div class="paper-links"><a href="https://arxiv.org/pdf/2406.13187" aria-label="PDF for DeCon">PDF</a> / <a href="https://github.com/Gank0078/DeCon" aria-label="Code for DeCon">Code</a></div>
+            <p class="paper-desc">Handles long-tailed semi-supervised learning with an unknown unlabeled class distribution by letting classifiers for common and rare categories learn from each other.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media">
+            <div class="one one-short">
+              <img src="images/semiclip.webp" alt="Trapezoidal consistency diagram joining labeled and unlabeled image–text pairs" width="420" height="272" loading="lazy">
+            </div>
+          </div>
+          <div class="paper-info">
+            <h3 class="paper-heading"><a class="papertitle" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/2058b90b1e0699770840471fc294d1e7-Abstract-Conference.html">Semi-Supervised CLIP Adaptation by Enforcing Semantic and Trapezoidal Consistency</a></h3>
+            <div class="paper-authors"><strong>Kai Gan</strong>, Bo Ye, Min-Ling Zhang, Tong Wei</div>
+            <div class="paper-venue"><em>ICLR</em>, <time datetime="2025">2025</time> (<span class="ccf-rank" title="CCF Recommended List, 2026 edition">CCF-A</span>)</div>
+            <div class="paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/2058b90b1e0699770840471fc294d1e7-Paper-Conference.pdf" aria-label="PDF for SemiCLIP">PDF</a> / <a href="https://github.com/Gank0078/SemiCLIP" aria-label="Code for SemiCLIP">Code</a></div>
+            <p class="paper-desc">Adapts CLIP to new domains by using concepts from a few captions to guide learning from many uncaptioned images.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media">
+            <div class="paper-figure-grid" role="group" aria-label="FineSSL figures">
+              <a href="images/finessl-fig2-left.webp" title="Enlarge the left panel of FineSSL Figure 2">
+                <img src="images/finessl-fig2-left-thumb.webp" alt="Figure 2, left panel: distribution of pseudo-labels." width="192" height="152" loading="lazy">
+              </a>
+              <a href="images/finessl-fig2-right.webp" title="Enlarge the right panel of FineSSL Figure 2">
+                <img src="images/finessl-fig2-right-thumb.webp" alt="Figure 2, right panel: average confidence at different labeling levels." width="192" height="152" loading="lazy">
+              </a>
+              <a href="images/finessl-fig3a.webp" title="Enlarge FineSSL Figure 3(a)">
+                <img src="images/finessl-fig3a-thumb.webp" alt="Figure 3(a): change in pseudo-label accuracy during training." width="192" height="166" loading="lazy">
+              </a>
+              <a href="images/finessl-fig3b.webp" title="Enlarge FineSSL Figure 3(b)">
+                <img src="images/finessl-fig3b-thumb.webp" alt="Figure 3(b): change in pseudo-label entropy during training." width="192" height="166" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="paper-info">
+            <h3 class="paper-heading"><a class="papertitle" href="https://proceedings.mlr.press/v235/gan24a.html">Erasing the Bias: Fine-Tuning Foundation Models for Semi-Supervised Learning</a></h3>
+            <div class="paper-authors"><strong>Kai Gan</strong>, Tong Wei</div>
+            <div class="paper-venue"><em>ICML</em>, <time datetime="2024">2024</time> (<span class="ccf-rank" title="CCF Recommended List, 2026 edition">CCF-A</span>)</div>
+            <div class="paper-links"><a href="https://arxiv.org/pdf/2405.11756" aria-label="PDF for FineSSL">PDF</a> / <a href="https://github.com/Gank0078/FineSSL" aria-label="Code for FineSSL">Code</a></div>
+            <p class="paper-desc">Reduces class bias and overconfidence so pretrained models can learn more effectively from a few labeled examples and many unlabeled images.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media">
+            <div class="one one-short">
+              <img src="images/lps.webp" alt="LPS framework for learning from known and novel classes" width="420" height="223" loading="lazy">
+            </div>
+          </div>
+          <div class="paper-info">
+            <h3 class="paper-heading"><a class="papertitle" href="https://ijcai.org/proceedings/2024/593">Bridging the Gap: Learning Pace Synchronization for Open-World Semi-Supervised Learning</a></h3>
+            <div class="paper-authors">Bo Ye, <strong>Kai Gan</strong>, Tong Wei, Min-Ling Zhang</div>
+            <div class="paper-venue"><em>IJCAI</em>, <time datetime="2024">2024</time> (<span class="ccf-rank" title="CCF Recommended List, 2026 edition">CCF-B</span>)</div>
+            <div class="paper-links"><a href="https://ijcai.org/proceedings/2024/0593.pdf" aria-label="PDF for Learning Pace Synchronization">PDF</a> / <a href="https://github.com/yebo0216best/LPS-main" aria-label="Code for Learning Pace Synchronization">Code</a></div>
+            <p class="paper-desc">Balances how quickly a model learns familiar and unfamiliar categories, helping it discover new categories in unlabeled images.</p>
+          </div>
+        </article>
+        <article class="paper">
+          <div class="paper-media">
+            <div class="one one-short">
+              <img src="images/acr.webp" alt="ACR framework for adaptive consistency regularization" width="420" height="256" loading="lazy">
+            </div>
+          </div>
+          <div class="paper-info">
+            <h3 class="paper-heading"><a class="papertitle" href="https://openaccess.thecvf.com/content/CVPR2023/html/Wei_Towards_Realistic_Long-Tailed_Semi-Supervised_Learning_Consistency_Is_All_You_Need_CVPR_2023_paper.html">Towards Realistic Long-Tailed Semi-Supervised Learning: Consistency Is All You Need</a></h3>
+            <div class="paper-authors">Tong Wei, <strong>Kai Gan</strong></div>
+            <div class="paper-venue"><em>CVPR</em>, <time datetime="2023">2023</time> (<span class="ccf-rank" title="CCF Recommended List, 2026 edition">CCF-A</span>)</div>
+            <div class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Wei_Towards_Realistic_Long-Tailed_Semi-Supervised_Learning_Consistency_Is_All_You_Need_CVPR_2023_paper.pdf" aria-label="PDF for ACR">PDF</a> / <a href="https://github.com/Gank0078/ACR" aria-label="Code for ACR">Code</a></div>
+            <p class="paper-desc">Corrects the labels a model assigns to unlabeled images using an estimate of how often each category appears in those images.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="profile-section" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Internship</h2>
+        <article class="profile-entry">
+          <div class="organization">
+            <img class="organization-mark" src="images/ant-group.png" alt="" width="128" height="128" loading="lazy">
+            <div>
+              <h3><a href="https://www.antgroup.com/en">Ant Group</a></h3>
+              <p>Research Intern, Multimodal Models</p>
+              <p class="profile-description">Worked on training discrete diffusion models for multimodal understanding and generation.</p>
+            </div>
+          </div>
+          <p class="profile-date"><time datetime="2025-07">Jul 2025</time> – <time datetime="2026-01">Jan 2026</time></p>
+        </article>
+      </section>
+
+      <section class="profile-section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <article class="profile-entry">
+          <div>
+            <h3>Southeast University</h3>
+            <p>PhD studies, Intelligence Science and Technology</p>
+          </div>
+          <p class="profile-date"><time datetime="2024-03">Mar 2024</time> – Present</p>
+        </article>
+        <article class="profile-entry">
+          <div>
+            <h3>Southeast University</h3>
+            <p>Master’s studies, Computer Science and Technology</p>
+          </div>
+          <p class="profile-date"><time datetime="2022-09">Sep 2022</time> – <time datetime="2024-03">Mar 2024</time></p>
+        </article>
+        <article class="profile-entry">
+          <div>
+            <h3>Nanjing University of Information Science &amp; Technology</h3>
+            <p>BSc, Computer Science and Technology</p>
+          </div>
+          <p class="profile-date"><time datetime="2018-09">Sep 2018</time> – <time datetime="2022-06">Jun 2022</time></p>
+        </article>
+      </section>
+
+      <section class="profile-section" id="honors" aria-labelledby="honors-title">
+        <h2 id="honors-title">Honors &amp; Grants</h2>
+        <ul class="honors-list">
+          <li><time datetime="2026">2026</time> — National Scholarship (China)</li>
+          <li><time datetime="2026">2026</time> — Selected for the <abbr title="China Association for Science and Technology">CAST</abbr> Young Science and Technology Talent Cultivation Program for Doctoral Students</li>
+          <li><time datetime="2025">2025</time> — Project Lead, Postgraduate Research &amp; Practice Innovation Program of Jiangsu Province</li>
+        </ul>
+      </section>
+
+      <footer class="site-footer">
+        <p>Template adapted from <a href="https://github.com/jonbarron/jonbarron.github.io/tree/f3bcbc2f2397cfa1980a91e841379209ebc94cc8">Jon Barron’s homepage</a>.</p>
+      </footer>
+    </main>
+  </body>
+</html>
